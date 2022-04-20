@@ -1,4 +1,4 @@
-Triton UAS: Club
+# Triton UAS: Club
 
 Build, test, and fly their own autonomous planes
 
@@ -6,7 +6,7 @@ Autonomous Planes:Used to complete missions
 * Need a flying plane
 * Get to way point to download data
 
-Subteams:
+## Subteams:
 
 1. Airframe
 
