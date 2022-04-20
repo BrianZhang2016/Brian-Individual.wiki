@@ -14,7 +14,7 @@ Autonomous Planes:Used to complete missions
 
 1. Business
 
-* Airframe: Design and build their own aircraft
+### * Airframe: Design and build their own aircraft
 
 Uses Matlab and Python
 
@@ -24,7 +24,7 @@ Manufacturing: Create and design the aircraft
 
 UGV: Unman drone vehicle 
 
-* Embedded: Payload and Ground Control Station
+### * Embedded: Payload and Ground Control Station
 
 Payload: Doesn't explode and made to carry everything
 
@@ -38,4 +38,4 @@ New Path Planning(WIP): More efficient(Creates waypoints and finds the best rout
 
 Computer Vision: Being able to snap a photo of numbers/letters placed in the zone. Easier to classify color, direction, and what letter/number is placed in the zone.
 
-* Business: Focused on presenting to other people about their club. (Funding)
+### * Business: Focused on presenting to other people about their club. (Funding)
