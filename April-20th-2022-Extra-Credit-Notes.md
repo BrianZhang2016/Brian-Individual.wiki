@@ -8,11 +8,11 @@ Autonomous Planes:Used to complete missions
 
 Subteams:
 
-Airframe
+1. Airframe
 
-Embedded
+1. Embedded
 
-Buisness
+1. Business
 
 * Airframe: Design and build their own aircraft
 
