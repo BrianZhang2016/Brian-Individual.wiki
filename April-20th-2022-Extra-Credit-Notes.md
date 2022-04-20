@@ -40,4 +40,4 @@ Computer Vision: Being able to snap a photo of numbers/letters placed in the zon
 
 ### * Business: Focused on presenting to other people about their club. (Funding)
 
-Personal Take Aways: Club contains people who did Mechanical Engineering and Computer Science. Math: Logical math, barely any calculus. 
+## Personal Take Aways: Club contains people who did Mechanical Engineering and Computer Science. Math: Logical math, barely any calculus. 
