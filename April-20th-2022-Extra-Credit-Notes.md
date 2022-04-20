@@ -7,9 +7,12 @@ Autonomous Planes:Used to complete missions
 * Get to way point to download data
 
 Subteams:
-* Airframe
-* Embedded
-* Buisness
+
+Airframe
+
+Embedded
+
+Buisness
 
 * Airframe: Design and build their own aircraft
 
