@@ -39,3 +39,5 @@ New Path Planning(WIP): More efficient(Creates waypoints and finds the best rout
 Computer Vision: Being able to snap a photo of numbers/letters placed in the zone. Easier to classify color, direction, and what letter/number is placed in the zone.
 
 ### * Business: Focused on presenting to other people about their club. (Funding)
+
+Personal Take Aways: Club contains people who did Mechanical Engineering and Computer Science. Math: Logical math, barely any calculus. 
