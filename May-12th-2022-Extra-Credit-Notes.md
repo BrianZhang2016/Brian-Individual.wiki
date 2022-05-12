@@ -80,4 +80,8 @@ Can share public key (Receiver of people sending you crypto)
 
 It will be harder to buy houses in the future so it might be best to start investing in crypto
 
+Hashing protects peer to peer transactions and will cancel if it has been tempered with
 
+Takes 3 days to send money overseas with Swift since no one trust each other
+
+Bitcoin is very fast and more secure compared to natural bank transfer
