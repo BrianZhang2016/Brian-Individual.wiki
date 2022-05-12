@@ -1,5 +1,7 @@
 # Block Chain
 
+## Key Takeaways
+
 - Medha Parlikar: Chief Tech Officer
 
 Launched a new type of crypto, not in the US
@@ -32,5 +34,50 @@ Many generations of blockchain, ethereum is second. BTC Blockchain keeps complet
 
 Ethereum takes BTC and adds computation to it. BTC keeps balances, ethereum keeps track of outcomes of a program executing.
 
+Peer to Peer network means that there is no central server and people can just communicate over a protocol. 
 
+Peer to peer that agrees on a transaction stored as pages on a ledger
+
+Hashing: Keeps transections secure
+
+Hashing system keeps blockchain intact unless if someone tempers with it causing it to cancel
  
+Concensus Protocol: Allows Peers to communicate. (Solution to Byzantine Generals Problem)
+
+Consensus makes all users agree on one way of communication. They exchange messages through a protocol to see if they're correct
+
+Needs to be peer to peer, Safe, when transaction goes to BTC. It won't be wound back.
+
+Takes 3 Days to send money over seas
+
+Swift: Third Party; send money from bank to swift then swift sends money overseas
+
+- No one trust each other so they trust protocol.
+
+Bitcoin is very fast and more secure compared to natural bank transfer.
+
+Blockchain nodes operates as if it's a google doc, Everyone can see changes in real time.
+
+Certain amount of transactions goes through a block. Blocks are stacked onto blocks onto one major blockchain. Run through every blocks to get to the one you want, takes about 2 terabytes (about 2-3 weeks to run all the transactions again). Updates the global state trie.
+
+Stay in sync through messages and transactions
+
+anyone can reach the top of ethereum by syncing 
+
+At Casper, two unique consensus protocols
+
+Hashing is security through work as it takes a ton of work and gains more time and expensiveness
+
+84% of enterprises are looking at blockchain
+
+## Personal Takeaways
+
+Never share secret key with people
+
+-Secret Key allows you to send crypto to other people
+
+Can share public key (Receiver of people sending you crypto)
+
+It will be harder to buy houses in the future so it might be best to start investing in crypto
+
+
